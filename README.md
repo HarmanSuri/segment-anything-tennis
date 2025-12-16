@@ -1,4 +1,5 @@
 # This is a fork of SAM 2 to specifically find when in tennis footage the court is visible and therefore a rally is happening
+The main code for the CPS 843 final report is in __tennis_video_court_predictor.ipynb__
 
 ## Latest updates -- SAM 2: Segment Anything in Images and Videos
 
